@@ -1,10 +1,11 @@
 Metadata-Version: 2.4
 Name: world-data-austine
-Version: 1.0.0
-Summary: Curated global reference datasets for Python: animals, fruits, countries, capitals, cities, colors, languages, currencies, and continents
-Author: Austine Onwubiko
+Version: 1.0.1
+Summary: Curated global datasets for Python
+Author-email: Austine Onwubiko <austineonwubiko@gmail.com>
 License: MIT
-Keywords: data,dataset,animals,fruits,countries,capitals,cities,colors,languages,currencies,continents
+Project-URL: Homepage, https://github.com/austinewoody/world-data-austine
+Keywords: data,dataset,animals,fruits,countries,cities
 Classifier: Programming Language :: Python :: 3
 Classifier: License :: OSI Approved :: MIT License
 Classifier: Operating System :: OS Independent
