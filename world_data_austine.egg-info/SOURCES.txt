@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+world_data/__init__.py
+world_data/animals.py
+world_data/capitals.py
+world_data/cities.py
+world_data/colors.py
+world_data/continents.py
+world_data/countries.py
+world_data/currencies.py
+world_data/fruits.py
+world_data/languages.py
+world_data/utils.py
+world_data_austine.egg-info/PKG-INFO
+world_data_austine.egg-info/SOURCES.txt
+world_data_austine.egg-info/dependency_links.txt
+world_data_austine.egg-info/top_level.txt
