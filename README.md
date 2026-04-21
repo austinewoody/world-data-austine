@@ -1,5 +1,14 @@
 # world-data-austine
 
+![PyPI](https://img.shields.io/pypi/v/world-data-austine)
+![Python](https://img.shields.io/pypi/pyversions/world-data-austine)
+![License](https://img.shields.io/github/license/austinewoody/world-data-austine)
+![Downloads](https://img.shields.io/pypi/dm/world-data-austine)
+![Stars](https://img.shields.io/github/stars/austinewoody/world-data-austine)
+![Last Commit](https://img.shields.io/github/last-commit/austinewoody/world-data-austine)
+
+A Python package for accessing and working with world data (countries, regions, etc).
+
 A curated global reference data package for Python.
 
 ## Included datasets
